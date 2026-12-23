@@ -1,0 +1,98 @@
+[
+  {
+    "id": "TCK-1001",
+    "product": "IronWhey Isolate 1 kg chocolate",
+    "status": "resuelto",
+    "updatedAt": "2026-11-04T11:20:00Z",
+    "messages": [
+      {
+        "author": "Lucía Ferrer",
+        "text": "Hola, soy Lucía Ferrer. El bote de proteína me ha llegado con el precinto roto. Mi teléfono es 600 123 456."
+      },
+      {
+        "author": "Marta (Soporte Vitalcore)",
+        "text": "Hola Lucía, sentimos la incidencia. ¿Puedes enviarnos una foto del bote y del código de lote a calidad@vitalcore.example?"
+      },
+      {
+        "author": "Lucía Ferrer",
+        "text": "Enviadas las dos fotos."
+      },
+      {
+        "author": "Marta (Soporte Vitalcore)",
+        "text": "Recibidas. Te mandamos un bote nuevo sin coste, no hace falta que devuelvas el otro."
+      }
+    ]
+  },
+  {
+    "id": "TCK-1002",
+    "product": "Kreator Mono 500 g",
+    "status": "resuelto",
+    "updatedAt": "2026-11-12T16:05:00Z",
+    "messages": [
+      {
+        "author": "Javier Ortega",
+        "text": "Buenas, me llamo Javier Ortega. ¿Tengo que hacer fase de carga con la creatina? Si preferís llamar, mi número es +34 611 222 333."
+      },
+      {
+        "author": "Marta (Soporte Vitalcore)",
+        "text": "Hola Javier, no es necesaria. Basta con 3 a 5 g diarios, también los días de descanso."
+      },
+      {
+        "author": "Javier Ortega",
+        "text": "Perfecto, gracias."
+      }
+    ]
+  },
+  {
+    "id": "TCK-1003",
+    "product": "Blaze 300",
+    "status": "pendiente",
+    "updatedAt": "2026-11-20T09:40:00Z",
+    "messages": [
+      {
+        "author": "Nerea Campos",
+        "text": "Soy Nerea Campos y quiero devolver un Blaze 300 sin abrir. Contacto: 622-333-444."
+      },
+      {
+        "author": "Marta (Soporte Vitalcore)",
+        "text": "Hola Nerea, tienes 14 días naturales desde la recepción. ¿Nos indicas el número de pedido?"
+      },
+      {
+        "author": "Nerea Campos",
+        "text": "Lo busco y os lo paso. Firmado: Nerea."
+      }
+    ]
+  },
+  {
+    "id": "TCK-1004",
+    "product": "VeganPower 900 g vainilla",
+    "status": "abierto",
+    "updatedAt": "2026-12-02T18:30:00Z",
+    "messages": [
+      {
+        "author": "Diego Salas",
+        "text": "Hola, ¿cuándo vuelve a haber VeganPower de vainilla? Avisadme al 633444555. Un saludo, Diego Salas."
+      }
+    ]
+  },
+  {
+    "id": "TCK-1005",
+    "product": "IronWhey Isolate 2 kg vainilla",
+    "status": "resuelto",
+    "updatedAt": "2026-12-10T10:15:00Z",
+    "messages": [
+      {
+        "author": "Paula Ibáñez",
+        "text": "Soy Paula Ibáñez. Mi pedido todavía no ha salido y quiero cambiar el sabor a chocolate. Teléfono: 0034 644 555 666."
+      },
+      {
+        "author": "Marta (Soporte Vitalcore)",
+        "text": "Hola Paula, al no haberse entregado al transportista podemos cambiarlo sin coste. Ya está modificado."
+      },
+      {
+        "author": "Paula Ibáñez",
+        "text": "Genial. Si hay cualquier problema, llamadme al 644 55 56 66."
+      }
+    ]
+  }
+]

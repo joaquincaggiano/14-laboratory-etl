@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pdf-devoluciones",
+    "type": "pdf",
+    "path": "fuentes/politica-devoluciones.pdf",
+    "allowedGroups": ["clientes", "empleados", "directivos"]
+  },
+  {
+    "id": "pdf-atencion-cliente",
+    "type": "pdf",
+    "path": "fuentes/manual-atencion-cliente.pdf",
+    "allowedGroups": ["empleados", "directivos"]
+  },
+  {
+    "id": "pdf-calidad-proveedores",
+    "type": "pdf",
+    "path": "fuentes/manual-calidad-proveedores.pdf",
+    "allowedGroups": ["directivos"]
+  },
+  {
+    "id": "web-envios",
+    "type": "web",
+    "path": "fuentes/envios.html",
+    "allowedGroups": ["clientes", "empleados", "directivos"]
+  },
+  {
+    "id": "web-guia-creatina",
+    "type": "web",
+    "path": "fuentes/guia-creatina.html",
+    "allowedGroups": ["clientes", "empleados", "directivos"]
+  },
+  {
+    "id": "web-vitalcore-club",
+    "type": "web",
+    "path": "fuentes/vitalcore-club.html",
+    "allowedGroups": ["clientes", "empleados", "directivos"]
+  },
+  {
+    "id": "TCK-1001",
+    "type": "ticket",
+    "path": "fuentes/tickets.json",
+    "allowedGroups": ["empleados", "directivos"]
+  },
+  {
+    "id": "TCK-1002",
+    "type": "ticket",
+    "path": "fuentes/tickets.json",
+    "allowedGroups": ["empleados", "directivos"]
+  },
+  {
+    "id": "TCK-1003",
+    "type": "ticket",
+    "path": "fuentes/tickets.json",
+    "allowedGroups": ["empleados", "directivos"]
+  },
+  {
+    "id": "TCK-1004",
+    "type": "ticket",
+    "path": "fuentes/tickets.json",
+    "allowedGroups": ["empleados", "directivos"]
+  },
+  {
+    "id": "TCK-1005",
+    "type": "ticket",
+    "path": "fuentes/tickets.json",
+    "allowedGroups": ["empleados", "directivos"]
+  },
+  {
+    "id": "pdf-catalogo-2026",
+    "type": "pdf",
+    "path": "fuentes/catalogo-2026.pdf",
+    "allowedGroups": ["clientes", "empleados", "directivos"]
+  }
+]

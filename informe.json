@@ -1,0 +1,24 @@
+{
+  "startedAt": "2026-12-22T22:39:52.498Z",
+  "finishedAt": "2026-12-22T22:39:52.591Z",
+  "loaded": [
+    "pdf-devoluciones",
+    "pdf-atencion-cliente",
+    "pdf-calidad-proveedores",
+    "web-envios",
+    "web-guia-creatina",
+    "web-vitalcore-club",
+    "TCK-1001",
+    "TCK-1002",
+    "TCK-1003",
+    "TCK-1004",
+    "TCK-1005"
+  ],
+  "errors": [
+    {
+      "id": "pdf-catalogo-2026",
+      "phase": "extract",
+      "message": "El fichero no es un PDF: no empieza por %PDF-"
+    }
+  ]
+}
