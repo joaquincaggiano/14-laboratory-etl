@@ -14,3 +14,12 @@ export async function upsertDocument(doc: CanonicalDocument): Promise<void> {
     [doc.id, doc.source, doc.title, doc.text, doc.updatedAt, doc.allowedGroups],
   );
 }
+
+export async function findDocumentText(id: string): Promise<string> {
+  const { rows } = await pool.query<{ text: string }>(
+    "SELECT text FROM canonical_documents WHERE id = $1",
+    [id],
+  );
+  if (!rows[0]) throw new Error(`No existe el documento ${id}`);
+  return rows[0].text;
+}

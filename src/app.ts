@@ -2,6 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { connectors } from "./connectors/index.js";
 import { upsertDocument } from "./db/canonical-documents.js";
 import { initSchema, pool } from "./db/client.js";
+import { exportDocuments } from "./helpers/export-documents.js";
 import { saveBronze } from "./helpers/save-bronze.js";
 import type { Phase, PipelineReport } from "./types/report.js";
 import type { Source } from "./types/source.js";
@@ -49,6 +50,7 @@ async function main() {
     );
     const report = await runPipeline(sources);
     await writeFile("informe.json", `${JSON.stringify(report, null, 2)}\n`);
+    await exportDocuments(sources, report.loaded);
     console.log(report);
   } finally {
     await pool.end();
